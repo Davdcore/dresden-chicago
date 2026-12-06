@@ -29,7 +29,17 @@
     "seemannsflirt": {
       "title": "Seemannsflirt",
       "tags": [
-        "player"
+        "seemannsflirt"
+      ],
+      "wikis": [
+        "player-wiki",
+        "gm-wiki"
+      ]
+    },
+    "sitzung-1": {
+      "title": "Erste Sitzung – Karibik und Isla de Muerta",
+      "tags": [
+        "sitzung-1"
       ],
       "wikis": [
         "player-wiki",

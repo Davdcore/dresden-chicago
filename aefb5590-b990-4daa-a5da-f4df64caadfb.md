@@ -1,7 +1,7 @@
 ---
 type: entity
 entityType: Player-Character
-title: Marry
+title: Mary
 tags:
   - player
 ---
