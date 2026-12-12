@@ -756,7 +756,7 @@ Naturgeister sind:
 - Geist durch dunkle Magie entstellt
 - War ursprünglich wohlwollend
 - Jetzt gefährlich
-- Kann er gerettet werden?
+- Kann er gerettet werdenue
 
 **Geistquest:**
 - Geist bittet um Hilfe
@@ -767,40 +767,40 @@ Naturgeister sind:
 **Besessener Verbrechen:**
 - Jemand verhält sich seltsam
 - Geistbesessenheit vermutet
-- Freiwillig oder erzwungen?
-- Exorzieren oder verhandeln?
+- Freiwillig oder erzwungenue
+- Exorzieren oder verhandelnue
 
 **Naturgeist-Konflikt:**
 - Sterbliche Bebauung bedroht wilden Ort
 - Geist verteidigt Territorium
 - Spielercharaktere geraten in die Mitte
-- Für Geist oder Sterbliche Partei ergreifen?
+- Für Geist oder Sterbliche Partei ergreifenue
 
 **Moralische Komplexität:**
 
-**Sind Geistwesen Personen?**
+**Sind Geistwesen Personenue**
 - Manche haben moralisches Empfinden
 - Gehen echte Beziehungen ein
-- Verdienen sie Rechte?
-- Oder nur nützliche Werkzeuge?
+- Verdienen sie Rechteue
+- Oder nur nützliche Werkzeugeue
 
 **Beschwörungsethik:**
-- Ist Beschwören Versklavung?
-- Oder legitime Kooperation?
-- Was ist mit erzwungener Bindung?
-- Wo ist die ethische Grenze?
+- Ist Beschwören Versklavungue
+- Oder legitime Kooperationue
+- Was ist mit erzwungener Bindungue
+- Wo ist die ethische Grenzeue
 
 **Besessenheitsrechte:**
-- Freiwillige Besessenheit OK?
-- Was, wenn der Wirt später aussteigen möchte?
-- Geister heraustreiben oder Deals respektieren?
+- Freiwillige Besessenheit OKue
+- Was, wenn der Wirt später aussteigen möchteue
+- Geister heraustreiben oder Deals respektierenue
 - Komplizierte Einwilligungsfragen
 
 **Sich von Emotionen ernähren:**
 - Phobophagen brauchen Angst zum Überleben
-- Gerechtfertigte Raubtierschaft?
-- Oder Viktimisierung?
-- Was ist mit einvernehmlichem Fressen?
+- Gerechtfertigte Raubtierschaftue
+- Oder Viktimisierungue
+- Was ist mit einvernehmlichem Fressenue
 
 **Geistmechaniken:**
 
@@ -848,7 +848,7 @@ Naturgeister sind:
 
 **Geistgemeinschaften:**
 
-**Haben Geistwesen eine Gesellschaft?**
+**Haben Geistwesen eine Gesellschaftue**
 - Wahrscheinlich nach Typ organisiert
 - Konzeptgeister in konzeptionellen Bereichen
 - Naturgeister an wilden Orten
@@ -894,12 +894,12 @@ Naturgeister sind:
 
 **Geistentwicklung:**
 
-**Können Geistwesen wachsen?**
+**Können Geistwesen wachsenue**
 - Gewinnen mit der Zeit Kraft
 - Lernen und passen sich an
 - Manche werden komplexer
 - Mögliche Aufstieg
-- Gespenst/Geist-Hybrid (Loa?)
+- Gespenst/Geist-Hybrid (Loaue)
 
 **Geistlebenszyklen:**
 - Entstehen aus Konzepten/Natur

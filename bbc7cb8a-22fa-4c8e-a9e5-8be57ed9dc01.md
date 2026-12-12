@@ -17,7 +17,7 @@ Große, ausgemergelte, krallenbewehrte „Frauen" mit langen grünlichen Haaren.
 
 Hekateische Hexen sind uralte übernatürliche Raubtiere, die einst den inneren Kreis der Hekate-Anhänger bildeten. Einige Legenden behaupten, dass Hekate selbst als Hexe begann und später zur Göttlichkeit aufstieg.
 
-### Was Sind Hekateische Hexen?
+### Was Sind Hekateische Hexenue
 
 **Ursprung:**
 - Alte Hekate-Kultmitglieder
@@ -332,8 +332,8 @@ Gegen drei Hexen gleichzeitig zu kämpfen ist möglicherweise selbstmörderisch.
 **Das Abkommen der Hexe:**
 - Benötige Information, die nur die Hexe hat
 - Mit dem Monster verhandeln
-- Was wird sie verlangen?
-- Kann man ihr vertrauen?
+- Was wird sie verlangenue
+- Kann man ihr vertrauenue
 
 **Alter Feind:**
 - Hexe hat einen Groll gegen den Mentor des Charakters
@@ -345,25 +345,25 @@ Gegen drei Hexen gleichzeitig zu kämpfen ist möglicherweise selbstmörderisch.
 - Kult versucht, Hekate zu erwecken
 - Hexen zentral für das Ritual
 - Erweckung aufhalten
-- Oder unterstützen? (komplizierte Wahl)
+- Oder unterstützenue (komplizierte Wahl)
 
 **Moralische Fragen:**
 
-**Sind Sie Böse?**
+**Sind Sie Böseue**
 - Anthropophagie ist eindeutig falsch
 - Aber es ist ihre Natur
 - Wahl vs. Biologie
-- Können Monster erlöst werden?
+- Können Monster erlöst werdenue
 
 **Dunkle Magie Nutzen:**
 - Hexen haben umfangreiches Wissen
-- Von ihnen lernen?
+- Von ihnen lernenue
 - Korruptionsrisiko
-- Macht – zu welchem Preis?
+- Macht – zu welchem Preisue
 
 **Vernunftbegabte Wesen Töten:**
 - Hexen sind intelligent
-- Mord oder Monsterjagd?
+- Mord oder Monsterjagdue
 - Moralisches Gewicht
 - Rechtfertigung
 
