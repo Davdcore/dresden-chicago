@@ -45,6 +45,15 @@
         "player-wiki",
         "gm-wiki"
       ]
+    },
+    "sitzung-2": {
+      "title": "Zweite Sitzung – Kinomord und Lagerhalle",
+      "tags": [
+        "sitzung-2"
+      ],
+      "wikis": [
+        "player-wiki"
+      ]
     }
   },
   "world": {
